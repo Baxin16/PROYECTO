@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emociones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                💗 Emociones
+            </a>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">INICIO</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="emociones.html">♥ EMOCIONES</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="juegos.html">🎮 JUEGOS</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aprende.html">📖 APRENDE</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="curiosidades.html">⭐ CURIOSIDADES</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PRESENTACIÓN PRINCIPAL -->
+    <section class="presentacion">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1>Las Emociones</h1>
+                    <h3>¡Conócelas, aprende y diviértete!</h3>
+                    <a href="emociones.html" class="btn btn-principal">
+                        Explora el sitio →
+                    </a>
+                </div>
+
+                <div class="col-md-6 text-center">
+                    <div class="caritas">
+                        <span>😊</span>
+                        <span>😢</span>
+                        <span>😡</span>
+                        <span>😨</span>
+                        <span>🤢</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE EMOCIONES -->
+    <section class="container py-5">
+        <div class="text-center mb-4">
+            <h2>Conoce tus emociones 💗</h2>
+            <p>
+                Todas las emociones son importantes.
+                Desliza las tarjetas y descubre más sobre cada una.
+            </p>
+        </div>
+
+        <!-- CARRUSEL DE BOOTSTRAP -->
+        <div id="carouselEmociones" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Emoción 1"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="1" aria-label="Emoción 2"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="2" aria-label="Emoción 3"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="3" aria-label="Emoción 4"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="4" aria-label="Emoción 5"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="5" aria-label="Emoción 6"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="6" aria-label="Emoción 7"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="7" aria-label="Emoción 8"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="8" aria-label="Emoción 9"></button>
+                <button type="button" data-bs-target="#carouselEmociones" data-bs-slide-to="9" aria-label="Emoción 10"></button>
+            </div>
+
+            <div class="carousel-inner rounded-5">
+                <!-- 1. ALEGRÍA -->
+                <div class="carousel-item active">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #fff0b8;">
+                        <div style="font-size: 55px;">😊</div>
+                        <h2>Alegría</h2>
+
+                        <p>
+                            La alegría es una emoción agradable que sentimos cuando
+                            algo nos hace felices, nos emociona o disfrutamos de un
+                            momento especial.
+                        </p>
+
+                        <h5>¿Cómo la reconocemos?</h5>
+                        <p>
+                            Cuando sonreímos, reímos, tenemos ganas de jugar
+                            o queremos compartir algo bonito con los demás.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Disfrutar el momento, expresar nuestra felicidad
+                            y compartirla con las personas que queremos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. TRISTEZA -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #dcecff;">
+                        <div style="font-size: 55px;">😢</div>
+                        <h2>Tristeza</h2>
+
+                        <p>
+                            La tristeza aparece cuando vivimos una situación
+                            difícil, perdemos algo importante o sentimos que
+                            algo no salió como esperábamos.
+                        </p>
+
+                        <h5>¿Cómo la reconocemos?</h5>
+                        <p>
+                            Podemos sentir ganas de llorar, estar más callados
+                            o querer pasar un momento tranquilos.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Hablar con alguien de confianza, expresar lo que
+                            sentimos y darnos tiempo para estar mejor.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3. ENOJO -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #ffd9d9;">
+                        <div style="font-size: 55px;">😡</div>
+                        <h2>Enojo</h2>
+
+                        <p>
+                            El enojo es una emoción que aparece cuando algo
+                            nos molesta, nos parece injusto o sentimos que
+                            nuestros límites no fueron respetados.
+                        </p>
+
+                        <h5>¿Cómo lo reconocemos?</h5>
+                        <p>
+                            Podemos sentir tensión, hablar más fuerte,
+                            fruncir el ceño o tener poca paciencia.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Respirar con calma, alejarnos un momento si lo
+                            necesitamos y expresar lo que nos molesta
+                            sin lastimar a nadie.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4. MIEDO -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #e6ddff;">
+                        <div style="font-size: 55px;">😨</div>
+                        <h2>Miedo</h2>
+
+                        <p>
+                            El miedo es una emoción que sentimos cuando
+                            percibimos un peligro o cuando algo nos parece
+                            desconocido o amenazante.
+                        </p>
+
+                        <h5>¿Cómo lo reconocemos?</h5>
+                        <p>
+                            Podemos sentir nervios, preocupación, ganas de
+                            escondernos o buscar protección.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Buscar apoyo, identificar qué nos preocupa
+                            y enfrentar poco a poco aquello que nos asusta,
+                            cuando sea seguro hacerlo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5. DESAGRADO -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #d8f2d5;">
+
+                        <div style="font-size: 55px;">🤢</div>
+                        <h2>Desagrado</h2>
+                        <p>
+                            El desagrado es una emoción que aparece cuando
+                            algo nos resulta desagradable, repulsivo o
+                            simplemente no nos gusta.
+                        </p>
+
+                        <h5>¿Cómo lo reconocemos?</h5>
+                        <p>
+                            Podemos hacer gestos de rechazo, arrugar la nariz
+                            o sentir ganas de alejarnos de algo.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Reconocer qué nos causa desagrado y expresar
+                            nuestras preferencias con respeto.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 6. ENVIDIA -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #d8f0e5;">
+                        <div style="font-size: 55px;">😒</div>
+                        <h2>Envidia</h2>
+
+                        <p>
+                            La envidia puede aparecer cuando deseamos tener
+                            algo que otra persona tiene o cuando comparamos
+                            nuestra situación con la de los demás.
+                        </p>
+
+                        <h5>¿Cómo la reconocemos?</h5>
+                        <p>
+                            Podemos sentir incomodidad, celos o tristeza
+                            al ver que alguien tiene algo que nosotros deseamos.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Reconocer lo que sentimos, valorar nuestras
+                            propias cualidades y aprender a alegrarnos
+                            por los logros de los demás.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 7. VERGÜENZA -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #f8ddeb;">
+
+                        <div style="font-size: 55px;">😳</div>
+                        <h2>Vergüenza</h2>
+                        <p>
+                            La vergüenza es una emoción que aparece cuando
+                            sentimos que estamos siendo observados o cuando
+                            creemos que hicimos algo que podría ser juzgado
+                            por otras personas.
+                        </p>
+
+                        <h5>¿Cómo la reconocemos?</h5>
+                        <p>
+                            Podemos sonrojarnos, hablar bajito, evitar
+                            las miradas o sentirnos incómodos.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Recordar que todos cometemos errores,
+                            tratarnos con amabilidad y aceptar que no
+                            tenemos que ser perfectos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 8. ANSIEDAD -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #eee2ff;">
+                        <div style="font-size: 55px;">😰</div>
+                        <h2>Ansiedad</h2>
+
+                        <p>
+                            La ansiedad es una respuesta que puede aparecer
+                            cuando nos preocupamos mucho por algo que podría
+                            suceder o por situaciones que nos generan incertidumbre.
+                        </p>
+
+                        <h5>¿Cómo la reconocemos?</h5>
+                        <p>
+                            Podemos sentir inquietud, nervios, dificultad
+                            para concentrarnos o preocupación constante.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Tomar pausas, respirar tranquilamente, organizar
+                            nuestras actividades y hablar con alguien de confianza
+                            si la preocupación nos afecta.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 9. ABURRIMIENTO -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #fff0d6;">
+                        <div style="font-size: 55px;">🥱</div>
+                        <h2>Aburrimiento</h2>
+
+                        <p>
+                            El aburrimiento aparece cuando sentimos que no
+                            tenemos algo interesante que hacer o cuando una
+                            actividad deja de llamar nuestra atención.
+                        </p>
+
+                        <h5>¿Cómo lo reconocemos?</h5>
+                        <p>
+                            Podemos sentir falta de interés, mirar constantemente
+                            el reloj o no saber qué actividad realizar.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Probar una actividad diferente, aprender algo nuevo,
+                            dibujar, jugar o descubrir algún pasatiempo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 10. MELANCOLÍA -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-column justify-content-center text-center p-4 p-md-5 rounded-5"
+                        style="min-height: 350px; background-color: #e1e3f8;">
+                        <div style="font-size: 55px;">🥺</div>
+                        <h2>Melancolía</h2>
+
+                        <p>
+                            La melancolía es un sentimiento de nostalgia o
+                            tristeza tranquila que puede aparecer cuando
+                            recordamos momentos, personas o experiencias
+                            importantes de nuestro pasado.
+                        </p>
+
+                        <h5>¿Cómo la reconocemos?</h5>
+                        <p>
+                            Podemos sentir nostalgia, recordar con cariño
+                            el pasado o extrañar momentos que ya terminaron.
+                        </p>
+
+                        <h5>¿Qué podemos hacer?</h5>
+                        <p>
+                            Aceptar nuestros recuerdos, compartirlos con
+                            alguien y disfrutar también las experiencias
+                            que vivimos en el presente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTONES PARA DESLIZAR -->
+            <div class="d-flex justify-content-center gap-3 mt-4">
+                <button class="btn btn-outline-secondary"
+                        type="button"
+                        data-bs-target="#carouselEmociones"
+                        data-bs-slide="prev">
+                    ← Anterior
+                </button>
+                <button class="btn btn-outline-secondary"
+                        type="button"
+                        data-bs-target="#carouselEmociones"
+                        data-bs-slide="next">
+                    Siguiente →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Emociones. Aprende, juega y sé feliz. 💗</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
