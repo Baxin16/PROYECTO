@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test | Emociones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- MENU DE NAVEGACION -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">💗 Emociones</a>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li><a class="nav-link" href="emociones.html">♥ EMOCIONES</a></li>
+                    <li><a class="nav-link" href="aprende.html">📖 APRENDE</a></li>
+                    <li><a class="nav-link" href="curiosidades.html">⭐ CURIOSIDADES</a></li>
+                    <li><a class="nav-link active" href="test.html">📝 TEST</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PRESENTACION -->
+    <section class="presentacion">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1>Las Emociones</h1>
+                    <h3>¡Conócelas, aprende y diviértete!</h3>
+                    <a href="emociones.html" class="btn btn-principal">
+                        Explora el sitio →
+                    </a>
+                </div>
+
+                <div class="col-md-6 text-center">
+                    <div class="caritas">
+                        <span>😊</span>
+                        <span>😢</span>
+                        <span>😡</span>
+                        <span>😨</span>
+                        <span>🤢</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTRODUCCION -->
+    <section class="container my-5">
+        <div class="text-center mb-4">
+            <h2>📝 Cuestionario de Bienestar Emocional</h2>
+            <p class="fs-5">
+                Una actividad de reflexión para conocer mejor cómo nos
+                hemos sentido durante las últimas dos semanas.
+            </p>
+        </div>
+
+        <div class="alert alert-info rounded-4">
+            <strong>Instrucciones:</strong>
+            Lee cada afirmación y selecciona la opción que mejor describa
+            con qué frecuencia te has sentido así durante las últimas dos semanas.
+            <hr>
+            <strong>Escala de puntuación:</strong><br>
+            0 = Nunca |
+            1 = Varios días |
+            2 = Más de la mitad de los días |
+            3 = Casi todos los días
+        </div>
+
+        <div class="alert alert-warning rounded-4">
+            <strong>Importante:</strong>
+            Este cuestionario es una actividad educativa de reflexión.
+            No es una prueba clínica ni permite diagnosticar problemas
+            emocionales o de salud mental. No tienes que compartir tus
+            respuestas si no lo deseas.
+        </div>
+    </section>
+
+    <!-- CUESTIONARIO -->
+    <section class="container mb-5">
+        <form id="formularioTest">
+            <div class="table-responsive">
+                <table class="table table-bordered align-middle text-center">
+                    <thead style="background-color: #f1eaff;">
+                        <tr>
+                            <th style="min-width: 280px;">
+                                Durante las últimas 2 semanas...
+                            </th>
+                            <th style="min-width: 100px;">
+                                Nunca<br>(0)
+                            </th>
+                            <th style="min-width: 100px;">
+                                Varios días<br>(1)
+                            </th>
+                            <th style="min-width: 120px;">
+                                Más de la mitad<br>(2)
+                            </th>
+                            <th style="min-width: 120px;">
+                                Casi todos los días<br>(3)
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <!-- BLOQUE 1 -->
+                        <tr>
+                            <td colspan="5" class="text-start fw-bold"
+                                style="background-color: #ffeaf2;">
+                                Bloque 1: Estado de ánimo y energía
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                1. Me he sentido con poca energía, cansado/a
+                                o fatigado/a sin un motivo físico claro.
+                            </td>
+                            <td><input type="radio" name="q1" value="0" required></td>
+                            <td><input type="radio" name="q1" value="1"></td>
+                            <td><input type="radio" name="q1" value="2"></td>
+                            <td><input type="radio" name="q1" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                2. He sentido poco interés o placer al hacer
+                                las actividades que normalmente disfruto.
+                            </td>
+                            <td><input type="radio" name="q2" value="0" required></td>
+                            <td><input type="radio" name="q2" value="1"></td>
+                            <td><input type="radio" name="q2" value="2"></td>
+                            <td><input type="radio" name="q2" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                3. Me he sentido desanimado/a, triste
+                                o con sensación de vacío.
+                            </td>
+                            <td><input type="radio" name="q3" value="0" required></td>
+                            <td><input type="radio" name="q3" value="1"></td>
+                            <td><input type="radio" name="q3" value="2"></td>
+                            <td><input type="radio" name="q3" value="3"></td>
+                        </tr>
+
+                        <!-- BLOQUE 2 -->
+                        <tr>
+                            <td colspan="5" class="text-start fw-bold"
+                                style="background-color: #e9f4ff;">
+                                Bloque 2: Estrés y preocupaciones
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                4. Me he sentido nervioso/a, ansioso/a
+                                o con los nervios de punta.
+                            </td>
+                            <td><input type="radio" name="q4" value="0" required></td>
+                            <td><input type="radio" name="q4" value="1"></td>
+                            <td><input type="radio" name="q4" value="2"></td>
+                            <td><input type="radio" name="q4" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                5. He tenido dificultades para dejar de
+                                preocuparme por distintas situaciones.
+                            </td>
+                            <td><input type="radio" name="q5" value="0" required></td>
+                            <td><input type="radio" name="q5" value="1"></td>
+                            <td><input type="radio" name="q5" value="2"></td>
+                            <td><input type="radio" name="q5" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                6. Me he sentido abrumado/a por mis
+                                responsabilidades diarias, como los estudios
+                                o las tareas de casa.
+                            </td>
+                            <td><input type="radio" name="q6" value="0" required></td>
+                            <td><input type="radio" name="q6" value="1"></td>
+                            <td><input type="radio" name="q6" value="2"></td>
+                            <td><input type="radio" name="q6" value="3"></td>
+                        </tr>
+
+                        <!-- BLOQUE 3 -->
+                        <tr>
+                            <td colspan="5" class="text-start fw-bold"
+                                style="background-color: #e8f8ee;">
+                                Bloque 3: Regulación emocional y entorno
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                7. Me he sentido irritable o me he enojado
+                                con facilidad por situaciones pequeñas.
+                            </td>
+                            <td><input type="radio" name="q7" value="0" required></td>
+                            <td><input type="radio" name="q7" value="1"></td>
+                            <td><input type="radio" name="q7" value="2"></td>
+                            <td><input type="radio" name="q7" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                8. He tenido dificultad para concentrarme
+                                en mis tareas o tomar decisiones cotidianas.
+                            </td>
+                            <td><input type="radio" name="q8" value="0" required></td>
+                            <td><input type="radio" name="q8" value="1"></td>
+                            <td><input type="radio" name="q8" value="2"></td>
+                            <td><input type="radio" name="q8" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                9. He tenido problemas para dormir o he
+                                notado cambios en mis horarios de sueño.
+                            </td>
+                            <td><input type="radio" name="q9" value="0" required></td>
+                            <td><input type="radio" name="q9" value="1"></td>
+                            <td><input type="radio" name="q9" value="2"></td>
+                            <td><input type="radio" name="q9" value="3"></td>
+                        </tr>
+
+                        <tr>
+                            <td class="text-start">
+                                10. Me he sentido aislado/a o he tenido
+                                dificultad para pedir apoyo a personas cercanas.
+                            </td>
+                            <td><input type="radio" name="q10" value="0" required></td>
+                            <td><input type="radio" name="q10" value="1"></td>
+                            <td><input type="radio" name="q10" value="2"></td>
+                            <td><input type="radio" name="q10" value="3"></td>
+                        </tr>
+
+                    </tbody>
+
+                    <!-- SUBTOTALES -->
+                    <tfoot style="background-color: #f1eaff;">
+                        <tr>
+                            <th>Subtotal por columna:</th>
+                            <th id="subtotal0">0</th>
+                            <th id="subtotal1">0</th>
+                            <th id="subtotal2">0</th>
+                            <th id="subtotal3">0</th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="text-center my-4">
+
+                <button type="button" class="btn btn-principal px-5"
+                    onclick="calcularTestBienestar()">
+                    Calcular resultado
+                </button>
+
+                <button type="reset" class="btn btn-secondary px-4"
+                    onclick="reiniciarTestBienestar()">
+                    Borrar respuestas
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <!-- RESULTADO INDEPENDIENTE -->
+    <section class="container mb-5" id="seccionResultado"
+        style="display: none;">
+
+        <div class="rounded-4 p-4 p-md-5 shadow"
+            style="background-color: #f1eaff;">
+
+            <div class="text-center mb-4">
+                <h2>📊 Resultado del cuestionario</h2>
+                <p>Este es el resumen de tus respuestas.</p>
+            </div>
+
+            <div class="card border-0 rounded-4 shadow-sm text-center mb-4">
+                <div class="card-body p-4">
+                    <h5>Puntaje total</h5>
+
+                    <h1 id="puntajeTotal"
+                        style="color: #8b65bd;">
+                        0 / 30
+                    </h1>
+
+                    <h4 id="nivelResultado"></h4>
+
+                    <p id="interpretacionResultado" class="mb-0"></p>
+                </div>
+            </div>
+
+            <h4 class="mb-3">Guía para interpretar los resultados</h4>
+
+            <p>
+                Los siguientes rangos describen únicamente la frecuencia
+                de las experiencias señaladas en este cuestionario.
+                No representan diagnósticos ni miden por sí solos la salud
+                emocional de una persona.
+            </p>
+
+            <div class="table-responsive">
+                <table class="table table-bordered bg-white align-middle">
+
+                    <thead style="background-color: #e4d7fa;">
+                        <tr>
+                            <th>Puntaje total</th>
+                            <th>Rango orientativo</th>
+                            <th>Interpretación y sugerencia</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>0 – 7 puntos</td>
+                            <td>Experiencias poco frecuentes</td>
+                            <td>
+                                Las experiencias mencionadas aparecieron
+                                con poca frecuencia. Puedes continuar
+                                cuidando tus hábitos y mantener actividades
+                                que te hagan sentir bien.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>8 – 14 puntos</td>
+                            <td>Algunas experiencias frecuentes</td>
+                            <td>
+                                Algunas situaciones pudieron generar
+                                cansancio o preocupación. Puede ser útil
+                                descansar, organizar tus actividades y
+                                hablar con alguien de confianza.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>15 – 21 puntos</td>
+                            <td>Varias experiencias frecuentes</td>
+                            <td>
+                                Varias de las experiencias señaladas
+                                aparecieron con frecuencia. Considera
+                                conversar con una persona adulta de
+                                confianza o buscar orientación profesional.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>22 – 30 puntos</td>
+                            <td>Muchas experiencias frecuentes</td>
+                            <td>
+                                Las experiencias señaladas aparecieron
+                                con mucha frecuencia. Es importante no
+                                enfrentarlas en soledad y buscar apoyo
+                                de una persona adulta de confianza y de
+                                un profesional de salud.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+            <div class="alert alert-warning rounded-4 mt-4">
+                <strong>Recuerda:</strong>
+                Una puntuación no define quién eres ni determina un
+                diagnóstico. Si algo te preocupa o está afectando tu
+                vida diaria, hablar con alguien de confianza puede ser
+                un buen primer paso, independientemente del resultado.
+            </div>
+
+            <h5 class="mt-4">Notas u observaciones:</h5>
+
+            <textarea class="form-control rounded-3"
+                rows="4"
+                placeholder="Espacio opcional para escribir observaciones..."></textarea>
+
+            <div class="text-center mt-4">
+                <button type="button" class="btn btn-principal"
+                    onclick="window.print()">
+                    Imprimir resultado
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRASE FINAL -->
+    <section class="container my-5 text-center">
+        <div class="p-4 rounded-4"
+            style="background-color: #fff0f5;">
+            <h3>💗 ¡Tus emociones importan!</h3>
+            <p class="fs-5 mb-0">
+                Reconocer lo que sentimos es el primer paso para
+                comprendernos y cuidarnos.
+            </p>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Emociones. Aprende, juega y sé feliz. 💗</p>
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP Y JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

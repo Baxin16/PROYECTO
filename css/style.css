@@ -70,57 +70,6 @@ body {
     color: white;
 }
 
-/* Emociones */
-.emociones {
-    padding-top: 35px;
-    padding-bottom: 35px;
-}
-
-.emociones h2 {
-    text-align: center;
-    font-size: 35px;
-    font-weight: bold;
-    color: #51258b;
-    margin-bottom: 30px;
-}
-
-.tarjeta {
-    border: none;
-    border-radius: 20px;
-    text-align: center;
-    padding: 15px;
-    height: 100%;
-}
-
-.emoji {
-    font-size: 65px;
-    margin-bottom: 10px;
-}
-
-.tarjeta h4 {
-    font-weight: bold;
-}
-
-.alegria {
-    background-color: #ffe69c;
-}
-
-.tristeza {
-    background-color: #c9e2ff;
-}
-
-.enojo {
-    background-color: #ffcaca;
-}
-
-.miedo {
-    background-color: #e2ccff;
-}
-
-.desagrado {
-    background-color: #d6efb9;
-}
-
 /* Información */
 .informacion {
     padding-top: 20px;

@@ -80,3 +80,133 @@ function siguientePregunta() {
 
     }
 }
+
+// ========================================
+// CUESTIONARIO DE BIENESTAR EMOCIONAL
+// ========================================
+
+// CALCULAR LOS RESULTADOS
+function calcularTestBienestar() {
+
+    let puntajeTotal = 0;
+
+    // Contadores de respuestas por columna
+    let subtotales = [0, 0, 0, 0];
+
+    // Revisar las 10 preguntas
+    for (let i = 1; i <= 10; i++) {
+
+        let respuesta = document.querySelector(
+            'input[name="q' + i + '"]:checked'
+        );
+
+        // Comprobar que todas estén contestadas
+        if (respuesta === null) {
+            alert("Por favor, responde todas las preguntas antes de continuar.");
+            return;
+        }
+
+        let valor = parseInt(respuesta.value);
+
+        // Sumar puntos
+        puntajeTotal += valor;
+
+        // Contar respuestas de cada columna
+        subtotales[valor]++;
+    }
+
+    // Mostrar subtotales
+    for (let i = 0; i <= 3; i++) {
+
+        document.getElementById("subtotal" + i).textContent =
+            subtotales[i];
+
+    }
+
+    // Mostrar puntaje total
+    document.getElementById("puntajeTotal").textContent =
+        puntajeTotal + " / 30";
+
+    let nivel = "";
+    let interpretacion = "";
+
+    // Interpretar el resultado
+    if (puntajeTotal <= 7) {
+
+        nivel = "Experiencias poco frecuentes";
+
+        interpretacion =
+            "Las experiencias mencionadas aparecieron con poca frecuencia. " +
+            "Continúa cuidando tus hábitos y realizando actividades que disfrutes.";
+
+    } else if (puntajeTotal <= 14) {
+
+        nivel = "Algunas experiencias frecuentes";
+
+        interpretacion =
+            "Algunas situaciones pudieron generar cansancio o preocupación. " +
+            "Puede ser útil descansar, organizar tus actividades y hablar " +
+            "con alguien de confianza.";
+
+    } else if (puntajeTotal <= 21) {
+
+        nivel = "Varias experiencias frecuentes";
+
+        interpretacion =
+            "Varias de las experiencias señaladas aparecieron con frecuencia. " +
+            "Considera conversar con una persona adulta de confianza o buscar " +
+            "orientación profesional.";
+
+    } else {
+
+        nivel = "Muchas experiencias frecuentes";
+
+        interpretacion =
+            "Las experiencias señaladas aparecieron con mucha frecuencia. " +
+            "Es importante buscar apoyo de una persona adulta de confianza " +
+            "y de un profesional de salud.";
+
+    }
+
+    // Colocar la interpretación en pantalla
+    document.getElementById("nivelResultado").textContent = nivel;
+
+    document.getElementById("interpretacionResultado").textContent =
+        interpretacion;
+
+    // Mostrar la sección de resultados
+    document.getElementById("seccionResultado").style.display = "block";
+
+    // Llevar al usuario hasta el resultado
+    document.getElementById("seccionResultado").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+// ========================================
+// REINICIAR EL CUESTIONARIO
+// ========================================
+
+function reiniciarTestBienestar() {
+
+    // Ocultar resultados
+    document.getElementById("seccionResultado").style.display = "none";
+
+    // Reiniciar puntaje
+    document.getElementById("puntajeTotal").textContent = "0 / 30";
+
+    // Reiniciar subtotales
+    for (let i = 0; i <= 3; i++) {
+
+        document.getElementById("subtotal" + i).textContent = "0";
+
+    }
+
+    // Limpiar textos
+    document.getElementById("nivelResultado").textContent = "";
+
+    document.getElementById("interpretacionResultado").textContent = "";
+
+}
