@@ -15,6 +15,41 @@ let preguntas = [
         texto: "3. ¿Dormir bien puede influir en nuestro estado de ánimo?",
         respuesta: true,
         explicacion: "¡Exacto! El descanso es importante para nuestro cerebro y nuestras emociones."
+    },
+    {
+        texto: " 4. ¿Es normal sentir tristeza o enojo ante situaciones dificiles? ",
+        respuesta: true,
+        explicacion: "Todas las emociones son naturales, validas y cumplen una funcion en nuestra vida."
+    },
+    {
+        texto: " 5. ¿Reprimir o ignorar nuestras emociones hacen que desaparezcan por completo?",
+        respuesta: false,
+        explicacion: "Guardar las emociones sin procesarlas suele generar mas estres o malestar a largo plazo."
+    },
+    {
+        texto: " 6. ¿La empatia es la capacidad de comprender y compartir los sentimientos de los demas?",
+        respuesta: true,
+        explicacion: "Ser empatico nos ayuda a ponernos en el lugar del otro y mejorar nuestras relaciones."
+    },
+    {
+        texto: " 7. ¿El miedo siempre es una emocion negativa que debemos evitar?",
+        respuesta: false,
+        explicacion: "El miedo es una emocion de supervivencia que nos alerta sobre posobles peligros."
+    },
+    {
+        texto: " 8. ¿Respirar profundamente puede ayudar a calmar el cuerpo cuando sentimos ansiedad o ira?",
+        respuesta: true,
+        explicacion: "La respiracion lenta envia señales al cerebro para relajar el sistema nervioso."
+    },
+    {
+        texto: "9 . ¿ Todas las personas reaccionan emocionalmente igual ante un mismo problema?",
+        respuesta: false,
+        explicacion: "Cada persona siente y reacciona distinto segun sus exxperiencias y personalidad"
+    },
+    {
+        texto: " 10. ¿Identificar y ponerle nombre a lo que sentimos ayuda a manejar mejor nuestras emociones?",
+        respuesta: true,
+        explicacion: "Reconocer lo que sentimos es el primer paso para regularlo de forma saludable."
     }
 ];
 
