@@ -4,17 +4,17 @@ let preguntas = [
     {
         texto: "1. ¿Podemos sentir dos emociones al mismo tiempo?",
         respuesta: true,
-        explicacion: "¡Correcto! Podemos sentir, por ejemplo, alegría y nervios al mismo tiempo."
+        explicacion: "Podemos sentir, por ejemplo, alegría y nervios al mismo tiempo."
     },
     {
         texto: "2. ¿Llorar siempre significa que estamos tristes?",
         respuesta: false,
-        explicacion: "¡Muy bien! También podemos llorar de alegría, emoción o alivio."
+        explicacion: "También podemos llorar de alegría, emoción o alivio."
     },
     {
         texto: "3. ¿Dormir bien puede influir en nuestro estado de ánimo?",
         respuesta: true,
-        explicacion: "¡Exacto! El descanso es importante para nuestro cerebro y nuestras emociones."
+        explicacion: "El descanso es importante para nuestro cerebro y nuestras emociones."
     },
     {
         texto: " 4. ¿Es normal sentir tristeza o enojo ante situaciones dificiles? ",
@@ -106,7 +106,7 @@ function siguientePregunta() {
             "¡Terminaste la actividad! 🎉";
 
         document.getElementById("resultado").textContent =
-            "Obtuviste " + puntos + " de 3 respuestas correctas.";
+            "Obtuviste " + puntos + " de 10 respuestas correctas.";
 
         document.getElementById("siguiente").style.display = "none";
 
